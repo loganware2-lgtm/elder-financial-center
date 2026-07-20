@@ -1,0 +1,583 @@
+<title>Elder Financial Center — East Alton, IL</title>
+<style>
+  :root {
+    --ink: #1E2A2D;
+    --ink-soft: #47555A;
+    --paper: #EDEFE7;
+    --surface: #F8F9F4;
+    --surface-2: #FFFFFF;
+    --line: rgba(30, 42, 45, 0.15);
+    --accent: #2F6152;
+    --accent-strong: #1F4A3D;
+    --accent-tint: rgba(47, 97, 82, 0.1);
+    --brass: #A9803D;
+    --brass-soft: rgba(169, 128, 61, 0.14);
+    --shadow: 0 1px 2px rgba(30, 42, 45, 0.06), 0 8px 24px rgba(30, 42, 45, 0.06);
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #E9EAE2;
+      --ink-soft: #B7C0BA;
+      --paper: #10160F;
+      --surface: #171F17;
+      --surface-2: #1B241C;
+      --line: rgba(233, 234, 226, 0.14);
+      --accent: #86BBA5;
+      --accent-strong: #A9D2C0;
+      --accent-tint: rgba(134, 187, 165, 0.12);
+      --brass: #D3AD64;
+      --brass-soft: rgba(211, 173, 100, 0.16);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #E9EAE2;
+    --ink-soft: #B7C0BA;
+    --paper: #10160F;
+    --surface: #171F17;
+    --surface-2: #1B241C;
+    --line: rgba(233, 234, 226, 0.14);
+    --accent: #86BBA5;
+    --accent-strong: #A9D2C0;
+    --accent-tint: rgba(134, 187, 165, 0.12);
+    --brass: #D3AD64;
+    --brass-soft: rgba(211, 173, 100, 0.16);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 28px rgba(0, 0, 0, 0.35);
+  }
+  :root[data-theme="light"] {
+    --ink: #1E2A2D;
+    --ink-soft: #47555A;
+    --paper: #EDEFE7;
+    --surface: #F8F9F4;
+    --surface-2: #FFFFFF;
+    --line: rgba(30, 42, 45, 0.15);
+    --accent: #2F6152;
+    --accent-strong: #1F4A3D;
+    --accent-tint: rgba(47, 97, 82, 0.1);
+    --brass: #A9803D;
+    --brass-soft: rgba(169, 128, 61, 0.14);
+    --shadow: 0 1px 2px rgba(30, 42, 45, 0.06), 0 8px 24px rgba(30, 42, 45, 0.06);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation: none !important; transition: none !important; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 18px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent-strong); }
+  a:focus-visible, button:focus-visible, .navlink:focus-visible {
+    outline: 3px solid var(--brass);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  h1, h2, h3 { font-family: var(--serif); color: var(--ink); text-wrap: balance; margin: 0; }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--brass);
+    font-weight: 600;
+  }
+
+  /* Header */
+  header.site {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 28px;
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    color: var(--ink);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .brand .mark {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: var(--accent);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+  nav.primary {
+    display: flex;
+    gap: 26px;
+    flex-wrap: wrap;
+  }
+  .navlink {
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+  }
+  .navlink:hover { color: var(--accent-strong); border-color: var(--accent); }
+  .call-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-strong);
+    color: #F7F8F4;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 9px 16px;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+  .call-btn:hover { background: var(--accent); }
+
+  @media (max-width: 720px) {
+    nav.primary { display: none; }
+    .header-inner { padding: 14px 20px; }
+  }
+
+  /* Hero */
+  .hero {
+    padding: 64px 0 48px;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .hero h1 {
+    font-size: clamp(2.1rem, 4.4vw, 3.1rem);
+    line-height: 1.15;
+    margin-top: 14px;
+  }
+  .hero .lede {
+    margin-top: 18px;
+    font-size: 1.15rem;
+    color: var(--ink-soft);
+    max-width: 34em;
+  }
+  .rule {
+    border: none;
+    border-top: 1px solid var(--line);
+    margin: 20px 0;
+  }
+  .rule.double {
+    border-top: 3px double var(--line);
+  }
+
+  .fact-card {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    box-shadow: var(--shadow);
+    padding: 26px 28px;
+  }
+  .fact-card dl { margin: 0; }
+  .fact-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.98rem;
+  }
+  .fact-row:last-child { border-bottom: none; }
+  .fact-row dt { color: var(--ink-soft); }
+  .fact-row dd { margin: 0; text-align: right; font-weight: 600; }
+  .fact-row a { color: var(--ink); text-decoration: none; }
+  .fact-row a:hover { color: var(--accent-strong); }
+
+  @media (max-width: 800px) {
+    .hero-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Sections */
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  .section-head { max-width: 42em; margin-bottom: 32px; }
+  .section-head h2 { font-size: clamp(1.55rem, 2.6vw, 2rem); margin-top: 10px; }
+  .section-head p { color: var(--ink-soft); margin-top: 12px; font-size: 1.05rem; }
+
+  /* What it is */
+  .concept-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--surface-2);
+  }
+  .concept-col {
+    padding: 26px 24px;
+    border-right: 1px solid var(--line);
+  }
+  .concept-col:last-child { border-right: none; }
+  .concept-col .k { font-family: var(--serif); font-size: 1.15rem; margin-bottom: 8px; }
+  .concept-col p { color: var(--ink-soft); font-size: 0.97rem; margin: 0; }
+  @media (max-width: 760px) {
+    .concept-cols { grid-template-columns: 1fr; }
+    .concept-col { border-right: none; border-bottom: 1px solid var(--line); }
+    .concept-col:last-child { border-bottom: none; }
+  }
+
+  /* Services */
+  .service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  .service-card {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 22px 22px 24px;
+  }
+  .service-card .tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-strong);
+    background: var(--accent-tint);
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .service-card h3 { font-size: 1.08rem; font-family: var(--sans); font-weight: 700; }
+  .service-card p { color: var(--ink-soft); font-size: 0.95rem; margin: 8px 0 0; }
+  @media (max-width: 860px) {
+    .service-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 560px) {
+    .service-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Who runs it */
+  .org-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .org-card {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .org-card .role {
+    font-family: var(--sans);
+    font-size: 0.76rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--brass);
+    font-weight: 700;
+  }
+  .org-card h3 { font-size: 1.25rem; }
+  .org-card p { color: var(--ink-soft); font-size: 0.96rem; margin: 0; }
+  .org-card .lead {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  @media (max-width: 860px) {
+    .org-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Visit / contact */
+  .visit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+  .visit-card {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 30px;
+  }
+  .visit-card h3 {
+    font-size: 1.1rem;
+    font-family: var(--sans);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  address {
+    font-style: normal;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+  .cta-panel {
+    background: var(--accent-strong);
+    color: #EFF3F0;
+    border-radius: 4px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    justify-content: center;
+  }
+  .cta-panel h3 { color: #F5F7F4; font-family: var(--serif); font-size: 1.3rem; }
+  .cta-panel p { color: rgba(239, 243, 240, 0.85); margin: 0; }
+  .cta-panel .call-btn {
+    background: var(--brass);
+    color: #241A08;
+    align-self: flex-start;
+    margin-top: 4px;
+  }
+  .cta-panel .call-btn:hover { background: #BC9450; }
+  @media (max-width: 800px) {
+    .visit-grid { grid-template-columns: 1fr; }
+  }
+
+  .landmark-note {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: var(--brass-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 16px 18px;
+    margin-top: 20px;
+    font-size: 0.94rem;
+    color: var(--ink-soft);
+  }
+  .landmark-note strong { color: var(--ink); }
+
+  footer {
+    padding: 36px 0 48px;
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+  }
+  footer .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: baseline;
+  }
+  footer p { margin: 0; max-width: 46em; }
+</style>
+
+<header class="site">
+  <div class="header-inner">
+    <a href="#top" class="brand"><span class="mark"></span>Elder Financial Center</a>
+    <nav class="primary">
+      <a class="navlink" href="#what">What It Is</a>
+      <a class="navlink" href="#services">Services</a>
+      <a class="navlink" href="#who">Who Runs It</a>
+      <a class="navlink" href="#visit">Visit &amp; Contact</a>
+    </nav>
+    <a class="call-btn" href="tel:+16186594499">Call (618) 659-4499</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">East Alton, Illinois</p>
+        <h1>One address for the legal, financial, and tax questions that come with getting older.</h1>
+        <p class="lede">The Elder Financial Center brings elder law attorneys, a financial planner, and an accountant into a single office, so seniors and their families can handle estate, money, and tax matters without driving to three different buildings.</p>
+        <hr class="rule">
+        <p style="color:var(--ink-soft); font-size:0.92rem;">Opened July 2020 at the St. Louis Regional Airport terminal building in East Alton.</p>
+      </div>
+      <div class="fact-card">
+        <dl>
+          <div class="fact-row">
+            <dt>Address</dt>
+            <dd>1 Terminal Drive<br>East Alton, IL 62024</dd>
+          </div>
+          <div class="fact-row">
+            <dt>Phone</dt>
+            <dd><a href="tel:+16186594499">(618) 659-4499</a></dd>
+          </div>
+          <div class="fact-row">
+            <dt>Landmark</dt>
+            <dd>St. Louis Regional Airport</dd>
+          </div>
+          <div class="fact-row">
+            <dt>Opened</dt>
+            <dd>July 2020</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What It Is</p>
+        <h2>Three practices, sharing one roof, for one purpose.</h2>
+        <p>Rather than a single company, the Center is a co-located partnership: an elder law firm, an independent financial planner, and an accounting practice each run their own business from the same office, specifically so older adults get legal, financial, and tax advice in one visit instead of several.</p>
+      </div>
+      <div class="concept-cols">
+        <div class="concept-col">
+          <p class="eyebrow" style="margin-bottom:2px;">01</p>
+          <p class="k">Legal counsel</p>
+          <p>Elder law attorneys handle estate plans, wills, and benefits planning.</p>
+        </div>
+        <div class="concept-col">
+          <p class="eyebrow" style="margin-bottom:2px;">02</p>
+          <p class="k">Financial planning</p>
+          <p>An independent advisor works through retirement and income questions.</p>
+        </div>
+        <div class="concept-col">
+          <p class="eyebrow" style="margin-bottom:2px;">03</p>
+          <p class="k">Tax &amp; accounting</p>
+          <p>An accountant handles filing, bookkeeping, and tax strategy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>What you can get help with here.</h2>
+        <p>Reported services span each of the three practices at the Center. Call ahead to confirm which specific services fit your situation.</p>
+      </div>
+      <div class="service-grid">
+        <div class="service-card">
+          <span class="tag">Legal</span>
+          <h3>Estate Planning &amp; Wills</h3>
+          <p>Wills, trusts, and long-term plans for passing on assets.</p>
+        </div>
+        <div class="service-card">
+          <span class="tag">Legal</span>
+          <h3>Medicaid Planning</h3>
+          <p>Structuring finances to plan for long-term care costs.</p>
+        </div>
+        <div class="service-card">
+          <span class="tag">Legal</span>
+          <h3>Veterans Benefits Planning</h3>
+          <p>Help navigating VA benefits available to veterans and spouses.</p>
+        </div>
+        <div class="service-card">
+          <span class="tag">Financial</span>
+          <h3>Financial &amp; Retirement Advising</h3>
+          <p>Planning income, savings, and investments through retirement.</p>
+        </div>
+        <div class="service-card">
+          <span class="tag">Tax</span>
+          <h3>Tax Preparation</h3>
+          <p>Annual filing and tax strategy handled on site.</p>
+        </div>
+        <div class="service-card">
+          <span class="tag">Tax</span>
+          <h3>Accounting Services</h3>
+          <p>Bookkeeping and financial record-keeping support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="who">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Who Runs It</p>
+        <h2>The three practices behind the Center.</h2>
+        <p>Each organization is independently run; together they staff the Elder Financial Center.</p>
+      </div>
+      <div class="org-grid">
+        <div class="org-card">
+          <p class="role">Elder Law</p>
+          <h3>Sivia Law</h3>
+          <p>An Edwardsville, Illinois law firm founded in 2006. Six of its attorneys work out of the Center, focused on elder law, estate planning, and benefits planning.</p>
+          <p class="lead">Six attorneys on site</p>
+        </div>
+        <div class="org-card">
+          <p class="role">Financial Planning</p>
+          <h3>Genesis Financial Group</h3>
+          <p>An independent financial planning practice providing retirement and financial advising to clients of the Center.</p>
+          <p class="lead">Led by Jon Payne</p>
+        </div>
+        <div class="org-card">
+          <p class="role">Tax &amp; Accounting</p>
+          <h3>Accelerated Tax</h3>
+          <p>An accounting and tax practice handling filing, bookkeeping, and tax strategy for Center clients.</p>
+          <p class="lead">Led by Jerry Ehlers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Visit &amp; Contact</p>
+        <h2>Get in touch.</h2>
+        <p>As a professional-services office rather than a walk-in storefront, it's best to call ahead and set up a time to meet with the practice you need.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>Location</h3>
+          <address>
+            Elder Financial Center<br>
+            1 Terminal Drive<br>
+            East Alton, IL 62024
+          </address>
+          <div class="landmark-note">
+            <span>&#9992;</span>
+            <span><strong>Look for the airport.</strong> The Center is housed in the terminal building at St. Louis Regional Airport.</span>
+          </div>
+        </div>
+        <div class="cta-panel">
+          <h3>Ready to talk to someone?</h3>
+          <p>Call the Center directly to ask which practice handles your question, or to schedule a meeting.</p>
+          <a class="call-btn" href="tel:+16186594499">Call (618) 659-4499</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Compiled from public business listings and news coverage, including the Illinois Business Journal's July 2020 report on the Center's opening. Hours, staff, and services may have changed since — call to confirm before visiting.</p>
+    <p>Elder Financial Center &middot; East Alton, IL</p>
+  </div>
+</footer>
